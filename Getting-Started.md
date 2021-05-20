@@ -10,7 +10,7 @@ The pipeline is written as a Snakefile which can be executed via [Snakemake](htt
 ```
 conda create -n snakemake -c bioconda -c conda-forge --no-channel-priority 'snakemake>=6.3.0'
 ```
-We highly recommend you install [Snakemake via conda](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html#installation-via-conda) like this so that you can use the `--use-conda` flag when calling `snakemake` to let it [automatically handle all dependencies](https://snakemake.readthedocs.io/en/stable/snakefiles/deployment.html#integrated-package-management) of the pipeline. Otherwise, you must manually install the dependencies listed in the [env files](envs).
+We highly recommend you install [Snakemake via conda](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html#installation-via-conda) like this so that you can use the `--use-conda` flag when calling `snakemake` to let it [automatically handle all dependencies](https://snakemake.readthedocs.io/en/stable/snakefiles/deployment.html#integrated-package-management) of the pipeline.
 
 # execution
 1. Activate snakemake via `conda`:
@@ -26,7 +26,7 @@ We highly recommend you install [Snakemake via conda](https://snakemake.readthed
 Log files describing the output of the pipeline will be created within the output directory. The `log` file contains a basic description of the progress of each rule, while the `qlog` file is more detailed.
 
 #### Executing the pipeline on your own data
-You must modify [the config.yaml file](../blob/config/config.yaml) to specify paths to your data. See [Inputs](inputs) for more information.
+You must modify [the config.yaml file](../blob/main/config/config.yaml) to specify paths to your data. See [Inputs](inputs) for more information.
 
 ### If this is your first time using Snakemake
 We recommend that you run `snakemake --help` to read about Snakemake's options. For example, to check that the pipeline will be executed correctly before you run it, you can call Snakemake with the `-n -p -r` flags. This is also a good way to familiarize yourself with the steps of the pipeline and their inputs and outputs (the latter of which are inputs to the first rule in the pipeline -- ie the `all` rule).
