@@ -1,2 +1,3 @@
 # VarBench
-The documentation for the VarBench pipeline.
+## [Getting Started](Getting-Started)
+Instructions for downloading, installing, and initially executing the pipeline.
